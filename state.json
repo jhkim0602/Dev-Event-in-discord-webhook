@@ -1891,6 +1891,20 @@
       ],
       "thread_id": "1524204078195019973"
     },
+    "2aad0cb6930a3f70b5d27d8a6d5cc7335f76bf1576d6edc5f5beecf274c980d8": {
+      "canonical_url": "https://docs.google.com/forms/d/e/1FAIpQLSculdM5dSvWcp9zjHInYFtysTGQHDpr-p9CJgKm1xqXNd7CRw/viewform",
+      "event_id": "2aad0cb6930a3f70b5d27d8a6d5cc7335f76bf1576d6edc5f5beecf274c980d8",
+      "message_id": "1579348427412869123",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+      "tags": [
+        "오프라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1579348427412869123"
+    },
     "2ac887d405d5637414c03895ecce34272a9d761ab28faddbcdf843025f2ea35b": {
       "canonical_url": "https://luma.com/compiled-8lsr",
       "event_id": "2ac887d405d5637414c03895ecce34272a9d761ab28faddbcdf843025f2ea35b",
@@ -2816,6 +2830,20 @@
       ],
       "thread_id": "1547410420816543758"
     },
+    "471acb43949bc312774d8372ee689bac79edf2ab3e341bc1b25b18cde42bc4bf": {
+      "canonical_url": "https://event-us.kr/hacklabrobotics/event/141768",
+      "event_id": "471acb43949bc312774d8372ee689bac79edf2ab3e341bc1b25b18cde42bc4bf",
+      "message_id": "1579348499584000143",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "Seoul Physical AI & Robotics Conference 2027",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1579348499584000143"
+    },
     "476186ea8e3648c0ac534a579f35deabc9e3d9103bc0863c7b8af4c6340b4649": {
       "canonical_url": "https://pytorchday.kr/",
       "event_id": "476186ea8e3648c0ac534a579f35deabc9e3d9103bc0863c7b8af4c6340b4649",
@@ -3375,6 +3403,20 @@
         "오프라인"
       ],
       "thread_id": "1567740274409476309"
+    },
+    "537d7919d499c7e87fc9cbadc0dd27210302707817a9afb4d47f91959f55181c": {
+      "canonical_url": "https://selectstar.ai/redteamchallenge",
+      "event_id": "537d7919d499c7e87fc9cbadc0dd27210302707817a9afb4d47f91959f55181c",
+      "message_id": "1579348479128506402",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
+      "tags": [
+        "오프라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1579348479128506402"
     },
     "53be24e951c4ea2c186d7739b1f17f460bc6854877a98dae6f1a94e1f332d90b": {
       "canonical_url": "https://inf.run/9zmtr",
@@ -4144,6 +4186,20 @@
       ],
       "thread_id": "1525291305813545002"
     },
+    "645c198dad35ec65ea3c33db353fb8440293bba635468e890c1a7f0b877f4881": {
+      "canonical_url": "https://luma.com/wjdcuwk4",
+      "event_id": "645c198dad35ec65ea3c33db353fb8440293bba635468e890c1a7f0b877f4881",
+      "message_id": "1579348386107367508",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "Physical AI Hackathon Korea 2026",
+      "tags": [
+        "오프라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1579348386107367508"
+    },
     "64e1a89ab6843eb01bf36c7a7e2b6301755331d67f06bbaf8ec3847f7dd3050c": {
       "canonical_url": "https://luma.com/umxl3zao",
       "event_id": "64e1a89ab6843eb01bf36c7a7e2b6301755331d67f06bbaf8ec3847f7dd3050c",
@@ -4346,6 +4402,20 @@
       ],
       "thread_id": "1522032623621378080"
     },
+    "6a42012e7d80866b6834677afd3e5da0418997408a5dd51b2d002e80a9707f4f": {
+      "canonical_url": "https://event-us.kr/selectstar/event/141603",
+      "event_id": "6a42012e7d80866b6834677afd3e5da0418997408a5dd51b2d002e80a9707f4f",
+      "message_id": "1579348458970681386",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "쏟아지는 AI 보안 규제, 어떤 준비가 필요할까요? [AI 보안 가이드라인 무료 웨비나]",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1579348458970681386"
+    },
     "6ab45f6c0b8f3a19394820d0a044a48570ac799ba465708ee5e7dad4c249b372": {
       "canonical_url": "https://dev-korea.com/events/dev-korea-14-september-2026",
       "event_id": "6ab45f6c0b8f3a19394820d0a044a48570ac799ba465708ee5e7dad4c249b372",
@@ -4455,6 +4525,20 @@
         "AI"
       ],
       "thread_id": "1499922453466579034"
+    },
+    "6d83e6980a51d6c8b83bb68f034366d112f2813bca0da1ed71734663d7330746": {
+      "canonical_url": "https://event-us.kr/datanet/event/141619",
+      "event_id": "6d83e6980a51d6c8b83bb68f034366d112f2813bca0da1ed71734663d7330746",
+      "message_id": "1579348445364363336",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "AI로 혼자 게임 만들어 성공하기 : 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1579348445364363336"
     },
     "6d8891e8ab095f3b3f9afe410138dae961f41d8abd8e1cf1788439575361dd56": {
       "canonical_url": "https://rocketpunch.com/event/T42oNQmVqq",
@@ -6237,6 +6321,20 @@
       ],
       "thread_id": "1573546327940268072"
     },
+    "8eb5ea0d96c8d2983e1d42af193644e6a9674d205c289f8ea0c239fe853be7dd": {
+      "canonical_url": "https://meetup.com/awskrug/events/317667487",
+      "event_id": "8eb5ea0d96c8d2983e1d42af193644e6a9674d205c289f8ea0c239fe853be7dd",
+      "message_id": "1579348491405234178",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "AWSKRUG #Busan지역 소모임 - LLM Gateway 결산 / AWS re:Invent 2026을 알면 트렌드가 보인다 (12월 21일)",
+      "tags": [
+        "오프라인",
+        "AI",
+        "클라우드"
+      ],
+      "thread_id": "1579348491405234178"
+    },
     "8ef1f6b863ab8d2af0a5120a350ef2b3dcd5fc483613d1a463bf35a89ab3e4fb": {
       "canonical_url": "https://pvs-studio.com/en/webinar/32",
       "event_id": "8ef1f6b863ab8d2af0a5120a350ef2b3dcd5fc483613d1a463bf35a89ab3e4fb",
@@ -6421,6 +6519,20 @@
         "AI"
       ],
       "thread_id": "1555400243246530652"
+    },
+    "93bb30f5bde9825e055d02bf59eec6f2069eedd6fd01d9e245a0bcd0cc20a695": {
+      "canonical_url": "https://aifactory.space/ko/competitions/9326",
+      "event_id": "93bb30f5bde9825e055d02bf59eec6f2069eedd6fd01d9e245a0bcd0cc20a695",
+      "message_id": "1579348394412089381",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "2026 LangChain Personal Agent Hackathon",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1579348394412089381"
     },
     "93ef4d7eb5b6899eb4475691971ded84e7cce022a15417751c8411af0b2fc33f": {
       "canonical_url": "https://event-us.kr/khpseminar/event/137948",
@@ -8078,6 +8190,19 @@
       ],
       "thread_id": "1480224034301018142"
     },
+    "baa86597607642a0dcf8fc0c444fe88d8be3bcc6a143e18e66ef5eb93e25e929": {
+      "canonical_url": "https://meetup.com/awskrug/events/317669021",
+      "event_id": "baa86597607642a0dcf8fc0c444fe88d8be3bcc6a143e18e66ef5eb93e25e929",
+      "message_id": "1579348432798089332",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "AWSKRUG Product Engineering 소모임 (12/14)",
+      "tags": [
+        "오프라인",
+        "클라우드"
+      ],
+      "thread_id": "1579348432798089332"
+    },
     "bac381966a206fbe2690c37c4a79b9fdf17d91bb85dd5a47236cc204e639335f": {
       "canonical_url": "https://event-us.kr/findy/event/131589",
       "event_id": "bac381966a206fbe2690c37c4a79b9fdf17d91bb85dd5a47236cc204e639335f",
@@ -8284,6 +8409,18 @@
         "AI"
       ],
       "thread_id": "1575736144828698706"
+    },
+    "c0777e02bfcd01a378edbd8c17ba64726a9259de0812424b8929fbc4c819ca09": {
+      "canonical_url": "https://luma.com/pdddatxb",
+      "event_id": "c0777e02bfcd01a378edbd8c17ba64726a9259de0812424b8929fbc4c819ca09",
+      "message_id": "1579348436619366523",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "Seoul iOS Meetup [December 2026]",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1579348436619366523"
     },
     "c1a2050e725eef5d260d65cdbb529910e704abb00ba9715b09b15ffca94c8897": {
       "canonical_url": "https://luma.com/kdth-2026",
@@ -9430,6 +9567,20 @@
       ],
       "thread_id": "1492308636301656124"
     },
+    "d9c4837c494391f5532b9f531306e215a8b2f625be6dc0c12c837c28b2624add": {
+      "canonical_url": "https://event-us.kr/pythonkorea/event/141733",
+      "event_id": "d9c4837c494391f5532b9f531306e215a8b2f625be6dc0c12c837c28b2624add",
+      "message_id": "1579348404784603160",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "파이썬 AI 공급망 보안 심포지엄 2026",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1579348404784603160"
+    },
     "d9db386f625c2fd0d5bb55c51f456e3ca6a14b2f896cd3cd130ba5c6fca6963c": {
       "canonical_url": "https://ticketa.co/event/o2k0l625",
       "event_id": "d9db386f625c2fd0d5bb55c51f456e3ca6a14b2f896cd3cd130ba5c6fca6963c",
@@ -9823,6 +9974,20 @@
         "AI"
       ],
       "thread_id": "1547410375832506419"
+    },
+    "e3d2918353c646d518a0b2ddce0d92356b2105845b2960654d5ff375214139aa": {
+      "canonical_url": "https://event-us.kr/theori/event/141669",
+      "event_id": "e3d2918353c646d518a0b2ddce0d92356b2105845b2960654d5ff375214139aa",
+      "message_id": "1579348417879220315",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "해킹 비용이 0에 수렴할 때: 공격자가 본 AI 시대 방어 전략",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1579348417879220315"
     },
     "e3f564f7cd670df8c2ce9d436637954054862f067ff02c41ae863948ff151386": {
       "canonical_url": "https://gwdckorea.co.kr/",
@@ -10885,6 +11050,19 @@
         "커리어"
       ],
       "thread_id": "1488322287991128197"
+    },
+    "f80fab18dd55c437f226fc6fe80dc51481fb0af107a9aa4650cc3d2e7b63f6fa": {
+      "canonical_url": "https://luma.com/d7pj0xzb",
+      "event_id": "f80fab18dd55c437f226fc6fe80dc51481fb0af107a9aa4650cc3d2e7b63f6fa",
+      "message_id": "1579348471503388788",
+      "posted": true,
+      "posted_at": "2026-12-07T13:06:37.385369+09:00",
+      "source_title": "Codex Community Meetup – Suwon",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1579348471503388788"
     },
     "f8217f23d2f42dc13c731a8d55a615bf42b1ec195e7fb0108893fc237d4bd613": {
       "canonical_url": "https://ticketa.co/event/ki83qyfs",
