@@ -97,6 +97,20 @@
       ],
       "thread_id": "1540864683286728765"
     },
+    "032a102faeb69a6cbe21ad183d4bc348e16f2bf3b3e0fb96b2e4741088700002": {
+      "canonical_url": "https://onoffmix.com/event/354817",
+      "event_id": "032a102faeb69a6cbe21ad183d4bc348e16f2bf3b3e0fb96b2e4741088700002",
+      "message_id": "1580125186940862490",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "[AI허브 안심존] Hands-On 데이터분석 : 미개방 데이터 체험",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1580125186940862490"
+    },
     "032e551b6e50761458d643d1643ca389cc43da02b367ae29f714261ff5b66d3a": {
       "canonical_url": "https://maplestoryworlds.nexon.com/events/ko/2026globalcontest",
       "event_id": "032e551b6e50761458d643d1643ca389cc43da02b367ae29f714261ff5b66d3a",
@@ -1577,6 +1591,18 @@
         "AI"
       ],
       "thread_id": "1567740283091681310"
+    },
+    "2277d45dbef1d423c1aca99986a2c43393c8b3203f38fab9024b096a38a06740": {
+      "canonical_url": "https://ticketa.co/event/78okq2o8",
+      "event_id": "2277d45dbef1d423c1aca99986a2c43393c8b3203f38fab9024b096a38a06740",
+      "message_id": "1580125145593286758",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1580125145593286758"
     },
     "234fbeb8958f912b3065e4fe1054320202301efb3e0559631c4a4e00a498f3b5": {
       "canonical_url": "https://event-us.kr/vllmkr/event/137780",
@@ -3062,6 +3088,19 @@
         "컨퍼런스/세미나"
       ],
       "thread_id": "1539415301995765781"
+    },
+    "4c027d49791c0c232f75792efa147788c1968b4a343580e45272edc499f9b31c": {
+      "canonical_url": "https://luma.com/fooao3dk",
+      "event_id": "4c027d49791c0c232f75792efa147788c1968b4a343580e45272edc499f9b31c",
+      "message_id": "1580125196453679176",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "Codex Community Meetup: Seoul",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1580125196453679176"
     },
     "4c2854934319d132c8345d8658a4d5aa72ee1f19e3f33c3261932c10282e32de": {
       "canonical_url": "https://rocketpunch.com/event/jXv3f6Ri5f",
@@ -6820,6 +6859,20 @@
       ],
       "thread_id": "1557948753988685994"
     },
+    "9a473f87f5ba76983404462934e0bc5e37b535dcc1e476136be0af5abda83b8f": {
+      "canonical_url": "https://luma.com/wqsb0ggx",
+      "event_id": "9a473f87f5ba76983404462934e0bc5e37b535dcc1e476136be0af5abda83b8f",
+      "message_id": "1580125222823010376",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1580125222823010376"
+    },
     "9a7f59a5d50afe28be8003bd063eafd1154933abda897afd79916961a93c4ee4": {
       "canonical_url": "https://국민참여고용서비스발굴온라인해커톤.com/",
       "event_id": "9a7f59a5d50afe28be8003bd063eafd1154933abda897afd79916961a93c4ee4",
@@ -8765,6 +8818,19 @@
       ],
       "thread_id": "1545235233413144607"
     },
+    "c8f60fab8187e440e085661bcc36a512f187223a54513d57813bb70fefd6fe6c": {
+      "canonical_url": "https://event-us.kr/beaverdam/event/141294",
+      "event_id": "c8f60fab8187e440e085661bcc36a512f187223a54513d57813bb70fefd6fe6c",
+      "message_id": "1580125157056454798",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "Beaver Dam Community Day : Season Finale",
+      "tags": [
+        "오프라인",
+        "클라우드"
+      ],
+      "thread_id": "1580125157056454798"
+    },
     "c93a3af57b7239006dc72247de1e792d9bfe9af06fd2d84892d2fedf4c1c73ca": {
       "canonical_url": "https://event-us.kr/techive/event/137668",
       "event_id": "c93a3af57b7239006dc72247de1e792d9bfe9af06fd2d84892d2fedf4c1c73ca",
@@ -9124,6 +9190,20 @@
         "AI"
       ],
       "thread_id": "1578169285845590208"
+    },
+    "cff2a1a777a9c976df82e389c4cfaa36168a2a44e43ea3393912b6e86c034ba7": {
+      "canonical_url": "https://event-us.kr/gghcs/event/141592",
+      "event_id": "cff2a1a777a9c976df82e389c4cfaa36168a2a44e43ea3393912b6e86c034ba7",
+      "message_id": "1580125174311813131",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1580125174311813131"
     },
     "d0dc346446f62aa53b110d719f9a782e7008655eff872c1559686556f7c213af": {
       "canonical_url": "https://ticketa.co/event/qihrrgnk",
@@ -10481,6 +10561,20 @@
       ],
       "thread_id": "1485058384788197386"
     },
+    "ee160a8c3f829491d8b0dc885e82075aca33a7ece8e27d004f064eb957b040e4": {
+      "canonical_url": "https://monithub.io/news/server-monitoring-webinar-2026-12-12",
+      "event_id": "ee160a8c3f829491d8b0dc885e82075aca33a7ece8e27d004f064eb957b040e4",
+      "message_id": "1580125135669567529",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1580125135669567529"
+    },
     "ee482aa0f16a5f0074752ac9ba12136dc90e422359588f076c741a7e6d9d2365": {
       "canonical_url": "https://rocketpunch.com/event/MOwYYHZ1a6",
       "event_id": "ee482aa0f16a5f0074752ac9ba12136dc90e422359588f076c741a7e6d9d2365",
@@ -10767,6 +10861,19 @@
         "AI"
       ],
       "thread_id": "1510073632636932328"
+    },
+    "f3057f2dcf423ff15be37d87e8571f5ae8750c9ce43d5dd8fc9c137a6e12684c": {
+      "canonical_url": "https://craftora.tech/hackathons/children-in-stem",
+      "event_id": "f3057f2dcf423ff15be37d87e8571f5ae8750c9ce43d5dd8fc9c137a6e12684c",
+      "message_id": "1580125203487391826",
+      "posted": true,
+      "posted_at": "2026-12-09T16:33:08.243197+09:00",
+      "source_title": "Children in STEM · Online Hackathon",
+      "tags": [
+        "온라인",
+        "해커톤"
+      ],
+      "thread_id": "1580125203487391826"
     },
     "f390170bb4f95883c72d643a05c2871eeb24dd2bb0ebd9034fe344a57c8f023a": {
       "canonical_url": "https://megazonesoft.com/gcp-fundamentals_20260908",
