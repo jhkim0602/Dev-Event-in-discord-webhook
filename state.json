@@ -771,6 +771,18 @@
       ],
       "thread_id": "1480224277780234426"
     },
+    "1080ee74b366b05b8a83607fbc4aaf6a62371cd805ed43434d3533bc689c78ca": {
+      "canonical_url": "https://luma.com/yellowkr5",
+      "event_id": "1080ee74b366b05b8a83607fbc4aaf6a62371cd805ed43434d3533bc689c78ca",
+      "message_id": "1581982878491869289",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1581982878491869289"
+    },
     "10a727c3c29f3914f7320af4d0ad830d7c941f82f1ce96b06acaab9012499eb2": {
       "canonical_url": "https://event-us.kr/pebblous/event/136147",
       "event_id": "10a727c3c29f3914f7320af4d0ad830d7c941f82f1ce96b06acaab9012499eb2",
@@ -2516,6 +2528,20 @@
       ],
       "thread_id": "1519130607614033921"
     },
+    "38751bfb46eea6451ab05b03b19efe312bd187d81c176ff0c36a22a2c991ad63": {
+      "canonical_url": "https://aifactory.space/ko/competitions/9332",
+      "event_id": "38751bfb46eea6451ab05b03b19efe312bd187d81c176ff0c36a22a2c991ad63",
+      "message_id": "1581982916647456881",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "[Track 1] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1581982916647456881"
+    },
     "39d8fbc6036a71b24e71b8452ef154a15a2496528d000c60d8f00d5284327f2f": {
       "canonical_url": "https://rocketpunch.com/event?eventId=cZlwtO40G0",
       "event_id": "39d8fbc6036a71b24e71b8452ef154a15a2496528d000c60d8f00d5284327f2f",
@@ -2612,6 +2638,20 @@
         "AI"
       ],
       "thread_id": "1542389951847473224"
+    },
+    "3cd86abdacc4989389b88c0e057f5769f35e6b370f0fbfc10d8c6b070a935a35": {
+      "canonical_url": "https://silsokplus.com/expo?ref=devevent",
+      "event_id": "3cd86abdacc4989389b88c0e057f5769f35e6b370f0fbfc10d8c6b070a935a35",
+      "message_id": "1581982954073235508",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "첫선 — 제1회 AI 창작·메이커 등단전",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1581982954073235508"
     },
     "3cf6adbd1518d5f5f10f64ae93f827646edf5f9dc9b2ec3e77087964770243e8": {
       "canonical_url": "https://2026datacontest.co.kr/",
@@ -3006,6 +3046,19 @@
         "AI"
       ],
       "thread_id": "1566270571057119304"
+    },
+    "4a8ec2d63dd2f23dee0b6d708b0141d5805cf8a21ef7fc165271f5a136d96b90": {
+      "canonical_url": "https://meetup.com/awskrug/events/317743552",
+      "event_id": "4a8ec2d63dd2f23dee0b6d708b0141d5805cf8a21ef7fc165271f5a136d96b90",
+      "message_id": "1581982860657819732",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "AWSKRUG 데브옵스 #DevOps 소모임 26번째 밋업 - re:Invent reCap (12월 22일)",
+      "tags": [
+        "오프라인",
+        "클라우드"
+      ],
+      "thread_id": "1581982860657819732"
     },
     "4ae77062f00727d2ce59b1337468b78c3eba211c1c3c88c827b92f90149bc0fe": {
       "canonical_url": "https://luma.com/haoh7sla",
@@ -4358,6 +4411,20 @@
       ],
       "thread_id": "1555400271566475339"
     },
+    "68b5610d6f94f1f988e3dc28dd297e18e0864b07212341ec128cbc93228a8187": {
+      "canonical_url": "https://aifactory.space/ko/competitions/9333",
+      "event_id": "68b5610d6f94f1f988e3dc28dd297e18e0864b07212341ec128cbc93228a8187",
+      "message_id": "1581982923844747308",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "[Track 2] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1581982923844747308"
+    },
     "691b095187769cf3b6356bc302c8e4f1bb0f6aa4d4d294a559e8a6ab682269f8": {
       "canonical_url": "https://event-us.kr/openkcloud/event/137324",
       "event_id": "691b095187769cf3b6356bc302c8e4f1bb0f6aa4d4d294a559e8a6ab682269f8",
@@ -5395,6 +5462,20 @@
         "AI"
       ],
       "thread_id": "1564822337101111297"
+    },
+    "7adac7f45f2ff1c707dbf3c339eb70d88a355ea688b29b2bd936dfce594d2dc3": {
+      "canonical_url": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
+      "event_id": "7adac7f45f2ff1c707dbf3c339eb70d88a355ea688b29b2bd936dfce594d2dc3",
+      "message_id": "1581982887870468178",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1581982887870468178"
     },
     "7bf548bce78e79678a610e080811bb1c442629a92910b8a9834d1317341ada82": {
       "canonical_url": "https://event-us.kr/hso/event/138582",
@@ -6573,6 +6654,18 @@
       ],
       "thread_id": "1555400243246530652"
     },
+    "938575906a2bed9350252415a7946c9defb2beb83c89d4f0e262661c69dd7573": {
+      "canonical_url": "https://event-us.kr/unzip/event/142160",
+      "event_id": "938575906a2bed9350252415a7946c9defb2beb83c89d4f0e262661c69dd7573",
+      "message_id": "1581982942455140544",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "2026.zip",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1581982942455140544"
+    },
     "93bb30f5bde9825e055d02bf59eec6f2069eedd6fd01d9e245a0bcd0cc20a695": {
       "canonical_url": "https://aifactory.space/ko/competitions/9326",
       "event_id": "93bb30f5bde9825e055d02bf59eec6f2069eedd6fd01d9e245a0bcd0cc20a695",
@@ -7299,6 +7392,20 @@
       ],
       "thread_id": "1572114051285389353"
     },
+    "a66aa22ef266f72ac199abb7b21d8d442a85d9be1e16d48040b5029418683e46": {
+      "canonical_url": "https://fastcampus.co.kr/event_online_agentcoding11",
+      "event_id": "a66aa22ef266f72ac199abb7b21d8d442a85d9be1e16d48040b5029418683e46",
+      "message_id": "1581982856018923561",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "[무료 세미나] AI 코딩에 개발자의 설계와 검증 더하기 : 프로덕트의 의도부터 코드의 품질까지",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1581982856018923561"
+    },
     "a67e7e3ef8fb5c385d3b0e63531efae3abca4d92c6c6ddab719b88ca19e1ddc6": {
       "canonical_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5OR2SEXPTFBkSxxQiDL5sJURUNBTEFGNE1VWlE4OE9BOUhBNU5RUlQ5RC4u&route=shorturl",
       "event_id": "a67e7e3ef8fb5c385d3b0e63531efae3abca4d92c6c6ddab719b88ca19e1ddc6",
@@ -7392,6 +7499,19 @@
         "AI"
       ],
       "thread_id": "1536519494095081583"
+    },
+    "a774219e3e3c28c721b216e38e0bedbc26d6a5012c6ed46197f7a162af406322": {
+      "canonical_url": "https://developeracademy.postech.ac.kr/event/foundation-seminar-jan13",
+      "event_id": "a774219e3e3c28c721b216e38e0bedbc26d6a5012c6ed46197f7a162af406322",
+      "message_id": "1581982934154354771",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "Apple 디벨로퍼 아카데미 - 세미나: 파운데이션 지원 시작하기",
+      "tags": [
+        "온라인",
+        "교육/부트캠프"
+      ],
+      "thread_id": "1581982934154354771"
     },
     "a7ff62046c0979fad9f9d3ac77647e9aa1479d77da1b9dcf27b99bcd31cbcffb": {
       "canonical_url": "https://luma.com/qg5xt98w",
@@ -8577,6 +8697,19 @@
       ],
       "thread_id": "1569570286712655956"
     },
+    "c325e9bfe41b32494dfe8c0bf10e1a110d0ce1b494a1ebf38c612f2ba74df1cd": {
+      "canonical_url": "https://speeddemon.dev/2027/kr",
+      "event_id": "c325e9bfe41b32494dfe8c0bf10e1a110d0ce1b494a1ebf38c612f2ba74df1cd",
+      "message_id": "1581982951854440480",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤",
+      "tags": [
+        "온라인",
+        "해커톤"
+      ],
+      "thread_id": "1581982951854440480"
+    },
     "c33303b0c720837c8ce2803e083579e4cb884f49e48ddc2dd6853d9fc77d6df7": {
       "canonical_url": "https://github.registration.goldcast.io/events/6dc10b2c-f650-48b2-b3c7-aa66937e774c",
       "event_id": "c33303b0c720837c8ce2803e083579e4cb884f49e48ddc2dd6853d9fc77d6df7",
@@ -8669,6 +8802,20 @@
         "교육/부트캠프"
       ],
       "thread_id": "1549227851897905173"
+    },
+    "c4ea3fbc82a0f9118981416853492c6509e178d06dda67b22951ee4399ca66d0": {
+      "canonical_url": "https://skku-on.vercel.app/",
+      "event_id": "c4ea3fbc82a0f9118981416853492c6509e178d06dda67b22951ee4399ca66d0",
+      "message_id": "1581982882220482632",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "성균관대학교 AI캠퍼스 임베디드 & 온디바이스 AI 개발 전문가 양성과정 (100% 국비지원)",
+      "tags": [
+        "오프라인",
+        "교육/부트캠프",
+        "AI"
+      ],
+      "thread_id": "1581982882220482632"
     },
     "c50cbf08f5ff44c5fa9e0c70abd4d627b8e8959bb7382b2c377dc83d2da7b0b8": {
       "canonical_url": "https://meetup.com/awskrug/events/315082322",
@@ -9217,6 +9364,20 @@
       ],
       "thread_id": "1512971891814564030"
     },
+    "d10b4866106c5573e95cf21ae58d7138257d5d1a875c26a98efa2389669e7d56": {
+      "canonical_url": "https://hackon.kr/e/629ff289",
+      "event_id": "d10b4866106c5573e95cf21ae58d7138257d5d1a875c26a98efa2389669e7d56",
+      "message_id": "1581982900335943771",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "HACK:ON 겨울 AI 해커톤",
+      "tags": [
+        "오프라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1581982900335943771"
+    },
     "d1110b217910b84bc53b591c99fb8dcf6aa8da27f66b0b6f522fec4b51ac1317": {
       "canonical_url": "https://rocketpunch.com/event/8V7auSHYUe",
       "event_id": "d1110b217910b84bc53b591c99fb8dcf6aa8da27f66b0b6f522fec4b51ac1317",
@@ -9367,6 +9528,20 @@
         "AI"
       ],
       "thread_id": "1569570244899373058"
+    },
+    "d394baeae421dcfccc5317409c845c38992255b51ec80e47a809045837b80f25": {
+      "canonical_url": "https://meetup.com/awskrug/events/317788601",
+      "event_id": "d394baeae421dcfccc5317409c845c38992255b51ec80e47a809045837b80f25",
+      "message_id": "1581982874649886771",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "AWSKRUG #Security 소모임 - 송년회 & re:Invent 보안 부문 Recap [12월 22일(화)]",
+      "tags": [
+        "오프라인",
+        "클라우드",
+        "보안"
+      ],
+      "thread_id": "1581982874649886771"
     },
     "d3b0879d2b20704ad9fb54a84f524c881b6904a075019733df41b47a564ea315": {
       "canonical_url": "https://onoffmix.com/event/353083",
@@ -9633,6 +9808,19 @@
         "컨퍼런스/세미나"
       ],
       "thread_id": "1552488864445374538"
+    },
+    "d95a54221632778646b3b8161495cfc547e1a70b0d2aaa026ca643f6fd8ad9f4": {
+      "canonical_url": "https://docs.google.com/forms/d/e/1FAIpQLSfOI8Cw_UpfpYdzWZRSeQfstZRW3AmuWvyHjml4ECUJi6J0fg/viewform",
+      "event_id": "d95a54221632778646b3b8161495cfc547e1a70b0d2aaa026ca643f6fd8ad9f4",
+      "message_id": "1581982868949700610",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "우리테크 12월 웨비나: 크리스마스 선물, 설렘 뒤에 숨겨진 숫자들 (RealPivot2 · RealBoard)",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나"
+      ],
+      "thread_id": "1581982868949700610"
     },
     "d979fa3502ebaea90cc6228c75d90e9edf248e21f758223448bed46fe55ff830": {
       "canonical_url": "https://ticketa.co/event/qenoc6he",
@@ -10641,6 +10829,19 @@
         "클라우드"
       ],
       "thread_id": "1524204126848680039"
+    },
+    "eef127123334e6fedbcf414a91eded9cb36efcd86ef6963801f75e86c52715ff": {
+      "canonical_url": "https://meetup.com/awskrug/events/317799429",
+      "event_id": "eef127123334e6fedbcf414a91eded9cb36efcd86ef6963801f75e86c52715ff",
+      "message_id": "1581982865015570533",
+      "posted": true,
+      "posted_at": "2026-12-14T19:35:03.362412+09:00",
+      "source_title": "AWSKRUG 네트워크 #network 소모임 (12월 23일)",
+      "tags": [
+        "오프라인",
+        "클라우드"
+      ],
+      "thread_id": "1581982865015570533"
     },
     "ef42b231968ca17b37d341c4998dcdf83e1d3f9b14767f80cb3e3220765fe597": {
       "canonical_url": "https://event-us.kr/ConventionSOOP/event/138223",
