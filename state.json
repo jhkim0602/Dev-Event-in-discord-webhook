@@ -14,6 +14,20 @@
       "tags": [],
       "thread_id": null
     },
+    "014c94a55404cd47c97bb0cd8fbc37a3b8b7ef799051260cfb6e89db6ef8c044": {
+      "canonical_url": "https://event-us.kr/fastcampus3t/event/142454",
+      "event_id": "014c94a55404cd47c97bb0cd8fbc37a3b8b7ef799051260cfb6e89db6ef8c044",
+      "message_id": "1583302759048810722",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1583302759048810722"
+    },
     "0231d87cd5211e47e96ddf71c3439d8256bff07bd9a30046257fe272d8f84482": {
       "canonical_url": "https://event-us.kr/kaci/event/139541",
       "event_id": "0231d87cd5211e47e96ddf71c3439d8256bff07bd9a30046257fe272d8f84482",
@@ -484,6 +498,19 @@
         "AI"
       ],
       "thread_id": "1480224243596791980"
+    },
+    "0a4413f784e2f287028a18dd4047ae06742ede90ebcf380b83846ec903c7f4c7": {
+      "canonical_url": "https://hackon.kr/e/a197e855",
+      "event_id": "0a4413f784e2f287028a18dd4047ae06742ede90ebcf380b83846ec903c7f4c7",
+      "message_id": "1583302852162355293",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
+      "tags": [
+        "온라인",
+        "공모전/대회"
+      ],
+      "thread_id": "1583302852162355293"
     },
     "0a951938cd1f0993c20c42154afdb6606e27850658269d5d68090f27c7ac1a0b": {
       "canonical_url": "https://meetup.com/awskrug/events/314639723",
@@ -2924,6 +2951,20 @@
       ],
       "thread_id": "1561544420816326718"
     },
+    "47bc868edb8e72b44100837e0033410ba076347068a300175c7c155188c8b998": {
+      "canonical_url": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
+      "event_id": "47bc868edb8e72b44100837e0033410ba076347068a300175c7c155188c8b998",
+      "message_id": "1583302833401233481",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1583302833401233481"
+    },
     "480575dd6b77717eb807352d1de15fbc49f79949c5f2742d58d86627fedea87c": {
       "canonical_url": "https://dacon.io/competitions/official/236749/overview/description",
       "event_id": "480575dd6b77717eb807352d1de15fbc49f79949c5f2742d58d86627fedea87c",
@@ -4742,6 +4783,19 @@
       ],
       "thread_id": "1547410460725346327"
     },
+    "6e8081cf75eae8f3d1f85af1591cec0b878a10fdecd7fa7c9e87d8a6eff73046": {
+      "canonical_url": "https://bridge.eaq.events/",
+      "event_id": "6e8081cf75eae8f3d1f85af1591cec0b878a10fdecd7fa7c9e87d8a6eff73046",
+      "message_id": "1583302748995059713",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "Europe-Asia Quantum Bridge Hackathon 2027",
+      "tags": [
+        "온라인",
+        "해커톤"
+      ],
+      "thread_id": "1583302748995059713"
+    },
     "6ecff1288a7801b722cc0ed2552029236d52c9c230052955d11566506dccf699": {
       "canonical_url": "https://daker.ai/public/hackathons/ai-platform-build-challenge-prelims",
       "event_id": "6ecff1288a7801b722cc0ed2552029236d52c9c230052955d11566506dccf699",
@@ -5640,6 +5694,20 @@
       ],
       "thread_id": "1545235212156538932"
     },
+    "7e4ebc7f86e478ce41e3fbb1cd70fae24933fde3e61612ec9f473a0795af244f": {
+      "canonical_url": "https://event-us.kr/tangunsoft/event/142438",
+      "event_id": "7e4ebc7f86e478ce41e3fbb1cd70fae24933fde3e61612ec9f473a0795af244f",
+      "message_id": "1583302814547845163",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "[JetBrains 웨비나] Air Governance로 에이전틱 개발을 확장하는 법",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1583302814547845163"
+    },
     "7ebf6adbe38c9cef1b052fbdb8d07dc69137f56067b97bbc7faa035de64ccfa6": {
       "canonical_url": "https://eventreg.oracle.com/profile/web/index.cfm?PKwebID=0x957012abcd",
       "event_id": "7ebf6adbe38c9cef1b052fbdb8d07dc69137f56067b97bbc7faa035de64ccfa6",
@@ -6385,6 +6453,20 @@
         "AI"
       ],
       "thread_id": "1575736176269201429"
+    },
+    "8d49669f34ab85af7954bafcf2f645feaca1c8118107f31d60bf1adf4dd62d7f": {
+      "canonical_url": "https://genrank.com/ko-kr/contest",
+      "event_id": "8d49669f34ab85af7954bafcf2f645feaca1c8118107f31d60bf1adf4dd62d7f",
+      "message_id": "1583302805244874793",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "GenRank.com 개발·영상 공모전 2027 (총상금 1,000만원)",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1583302805244874793"
     },
     "8d6defdbb8bab313336dda4a8135ddbec12d44a7acd950955ca49c8ae113a6da": {
       "canonical_url": "https://event-us.kr/pytorchkr/event/140260",
@@ -7648,6 +7730,20 @@
       ],
       "thread_id": "1490496404202983454"
     },
+    "aa683eaacf6d6ad8de7bac8e04664d49fd027b1d2c0024488d321166a0ee3c85": {
+      "canonical_url": "https://aicommunitydays.ai/hackathon/south-korea",
+      "event_id": "aa683eaacf6d6ad8de7bac8e04664d49fd027b1d2c0024488d321166a0ee3c85",
+      "message_id": "1583302768364626053",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "AICD Global Hackathon 2027: App + Agent (한국 예선)",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1583302768364626053"
+    },
     "aaa2aa20721cfde9ce3da102c84ea91b0a6d8ca6b77f98b6d59e6e40a4c3d01f": {
       "canonical_url": "https://event-us.kr/spacesallim/event/141247",
       "event_id": "aaa2aa20721cfde9ce3da102c84ea91b0a6d8ca6b77f98b6d59e6e40a4c3d01f",
@@ -7888,6 +7984,20 @@
         "AI"
       ],
       "thread_id": "1488322330064195584"
+    },
+    "af05e8663dd4c972e2bc9a3cc2793e9b0bb5472e0de6ba7e2c1f3995a0c0b617": {
+      "canonical_url": "https://challenge.deepx.ai/",
+      "event_id": "af05e8663dd4c972e2bc9a3cc2793e9b0bb5472e0de6ba7e2c1f3995a0c0b617",
+      "message_id": "1583302792708227124",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "DEEPX NPU Physical AI Challenge 2027 : Make It Real",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1583302792708227124"
     },
     "af7a4fb3cb719f742b6ccb9ae3ffd389737f6012d89bcfc8a73f3910f1813bc5": {
       "canonical_url": "https://event-us.kr/hyundaiautoever/event/130543",
@@ -8240,6 +8350,20 @@
         "AI"
       ],
       "thread_id": "1495570724960866427"
+    },
+    "b5993211a48cf4532c641c060e4d07fd533b9b770152297f28460644e7989419": {
+      "canonical_url": "https://event-us.kr/tobigs/event/140345",
+      "event_id": "b5993211a48cf4532c641c060e4d07fd533b9b770152297f28460644e7989419",
+      "message_id": "1583302845300736144",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "제23회 투빅스(TOBIG's) 컨퍼런스",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1583302845300736144"
     },
     "b5de269331d91f3e0de9e60312e2bf15fd89470216e5fe3244295139c7102eaf": {
       "canonical_url": "https://luma.com/b4s042ch",
@@ -8761,6 +8885,20 @@
         "컨퍼런스/세미나"
       ],
       "thread_id": "1521307025202483211"
+    },
+    "c3d12bf5325858b577570667a95ccc8e32a64f988986863d190e8c0be7e4d2af": {
+      "canonical_url": "https://event-us.kr/xbow/event/142541",
+      "event_id": "c3d12bf5325858b577570667a95ccc8e32a64f988986863d190e8c0be7e4d2af",
+      "message_id": "1583302781458976809",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "[웨비나] 공격자의 눈으로 다시 보는 보안 환경",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1583302781458976809"
     },
     "c3d82885c9a30909722b211738d8d987d6ebaea541b61c742c6502d0afba146d": {
       "canonical_url": "https://luma.com/6fx4hphm",
@@ -9611,6 +9749,19 @@
       ],
       "thread_id": "1545235201293025341"
     },
+    "d4ba0b5b87460276fee5a3e1f9c6125354c5db66d707aeecacb308a11ba05edd": {
+      "canonical_url": "https://event-us.kr/98pd3oyd/event/140673",
+      "event_id": "d4ba0b5b87460276fee5a3e1f9c6125354c5db66d707aeecacb308a11ba05edd",
+      "message_id": "1583302861066870846",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "2027 Microchip University Live-Busan",
+      "tags": [
+        "오프라인",
+        "교육/부트캠프"
+      ],
+      "thread_id": "1583302861066870846"
+    },
     "d53b1a8318312e31a9bc3f24c02726f8d2ad60a2fdd3cbb3d5c730489f3dc309": {
       "canonical_url": "https://devmento.co.kr/seminas/agentic2026.html",
       "event_id": "d53b1a8318312e31a9bc3f24c02726f8d2ad60a2fdd3cbb3d5c730489f3dc309",
@@ -10011,6 +10162,19 @@
         "AI"
       ],
       "thread_id": "1564822368382222498"
+    },
+    "dd2b331df5eb968298c0ef88e00aa1322088532bdcc5a7a8ef6dba8f9e4dabe1": {
+      "canonical_url": "https://luma.com/n8n-8u7a",
+      "event_id": "dd2b331df5eb968298c0ef88e00aa1322088532bdcc5a7a8ef6dba8f9e4dabe1",
+      "message_id": "1583302825973383359",
+      "posted": true,
+      "posted_at": "2026-12-18T10:59:49.956878+09:00",
+      "source_title": "n8n Asia Tour: Seoul Community Event · Meet the n8n Team",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1583302825973383359"
     },
     "ddc05cb60983a4c67edfb2dd2507ea828a23c50e69b4dddd0acbe1a701a666d4": {
       "canonical_url": "https://allforyoung.com/posts/83827",
