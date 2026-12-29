@@ -14,6 +14,20 @@
       "tags": [],
       "thread_id": null
     },
+    "013b5be08fff55a016fc49d5887abc169f4aa20710ce123c4b8a61246d6183f6": {
+      "canonical_url": "https://ticketa.co/event/owv9yeyq",
+      "event_id": "013b5be08fff55a016fc49d5887abc169f4aa20710ce123c4b8a61246d6183f6",
+      "message_id": "1587328184704311307",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Path.Combine #1: 모각작 워크샵 + 세미나 (그런데 AI를 곁들인)",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328184704311307"
+    },
     "014c94a55404cd47c97bb0cd8fbc37a3b8b7ef799051260cfb6e89db6ef8c044": {
       "canonical_url": "https://event-us.kr/fastcampus3t/event/142454",
       "event_id": "014c94a55404cd47c97bb0cd8fbc37a3b8b7ef799051260cfb6e89db6ef8c044",
@@ -205,6 +219,20 @@
       ],
       "thread_id": "1540141437427912835"
     },
+    "0443c5a60095b9a927c52fca814150b1e1c1b0b0927940b51fec69d3bd8098f1": {
+      "canonical_url": "https://meetup.com/awskrug/events/317922387",
+      "event_id": "0443c5a60095b9a927c52fca814150b1e1c1b0b0927940b51fec69d3bd8098f1",
+      "message_id": "1587328241754972254",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "AWSKRUG 플랫폼엔지니어링 모임 - 제조 Enterprise의 AX와 Agentic Engineering (1월 12일)",
+      "tags": [
+        "오프라인",
+        "AI",
+        "클라우드"
+      ],
+      "thread_id": "1587328241754972254"
+    },
     "049e63de633cb48fe5f7edb8d22bb6e7b1bfaa24eb15202febed1170d0a8ee6d": {
       "canonical_url": "https://event.wanted.co.kr/preopen_highfive2026",
       "event_id": "049e63de633cb48fe5f7edb8d22bb6e7b1bfaa24eb15202febed1170d0a8ee6d",
@@ -351,6 +379,20 @@
         "AI"
       ],
       "thread_id": "1564822392994406404"
+    },
+    "074a65c6a22444e7878681980323c41afce2476e41699346ec39527d3958455f": {
+      "canonical_url": "https://cloud9.devpost.com/",
+      "event_id": "074a65c6a22444e7878681980323c41afce2476e41699346ec39527d3958455f",
+      "message_id": "1587328283593408686",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1587328283593408686"
     },
     "07769ca44dfd015a25de805b09c5c802427a66d980d42e14d1ea409ad1d1062d": {
       "canonical_url": "https://event-us.kr/naekyehs/event/137280",
@@ -928,6 +970,19 @@
       ],
       "thread_id": "1552488726108700764"
     },
+    "127cf78eece71258ea406b0241fd5462b6ef697a6a8091b86be68a72d10ee72b": {
+      "canonical_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+      "event_id": "127cf78eece71258ea406b0241fd5462b6ef697a6a8091b86be68a72d10ee72b",
+      "message_id": "1587328366284111997",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
+      "tags": [
+        "오프라인",
+        "공모전/대회"
+      ],
+      "thread_id": "1587328366284111997"
+    },
     "12a73af243eb91f621a91d6a7705373b1cc6693c6e74934e3a2f683534e78d37": {
       "canonical_url": "https://event-us.kr/tug/event/139112",
       "event_id": "12a73af243eb91f621a91d6a7705373b1cc6693c6e74934e3a2f683534e78d37",
@@ -1171,6 +1226,20 @@
       ],
       "thread_id": "1574679001476366399"
     },
+    "15bc9c78533ff88daf904704509c66c6b49eb843c764604a26a91b62256ddeae": {
+      "canonical_url": "https://weggle-plus.co.kr/wegglethon/2027-01",
+      "event_id": "15bc9c78533ff88daf904704509c66c6b49eb843c764604a26a91b62256ddeae",
+      "message_id": "1587328342627975240",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "위글톤 1월 · 작심삼일 해커톤",
+      "tags": [
+        "오프라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1587328342627975240"
+    },
     "1625f861e5c43cf186f9597de4496777242f822f842fb3f23ea26837badadce1": {
       "canonical_url": "https://megazonesoft.com/gcp_fundamentals_core_infra_20260504",
       "event_id": "1625f861e5c43cf186f9597de4496777242f822f842fb3f23ea26837badadce1",
@@ -1359,6 +1428,20 @@
         "AI"
       ],
       "thread_id": "1556860856388550697"
+    },
+    "1bce840777f065b4e25f424465fbf18b64e1c64671bdafc043fc47ab7f907394": {
+      "canonical_url": "https://globalai.community/e/kvw3behi",
+      "event_id": "1bce840777f065b4e25f424465fbf18b64e1c64671bdafc043fc47ab7f907394",
+      "message_id": "1587328355609350145",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Ignite //localhost Daegu",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328355609350145"
     },
     "1c0ed5008cc32e71509a8285fb1082e0517a42e1566a1e0142eaf0f4bff9ce01": {
       "canonical_url": "https://luma.com/4u5dq8o7",
@@ -2052,6 +2135,20 @@
       ],
       "thread_id": "1547410441440067677"
     },
+    "2cf9442a2b7bb33055234708b8cc55a39ce2cd2a9930a1d861344399db4aa56e": {
+      "canonical_url": "https://enterprise.kt.com/campaign/axformula2027.do",
+      "event_id": "2cf9442a2b7bb33055234708b8cc55a39ce2cd2a9930a1d861344399db4aa56e",
+      "message_id": "1587328413754982443",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "KT AX FORMULA 2027",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328413754982443"
+    },
     "2d6e1b690a154387fa79fbdb8cba3d7557d770281f708ffd03a21c6eb160d7b0": {
       "canonical_url": "https://ticketa.co/event/6u6vfsn9",
       "event_id": "2d6e1b690a154387fa79fbdb8cba3d7557d770281f708ffd03a21c6eb160d7b0",
@@ -2734,6 +2831,20 @@
       ],
       "thread_id": "1549227712667852845"
     },
+    "3e6e4a76f979f550b5cc763fa5ba0b29a75abee2928eba1c784f820ab78fb148": {
+      "canonical_url": "https://event-us.kr/etnewsinternet/event/142793",
+      "event_id": "3e6e4a76f979f550b5cc763fa5ba0b29a75abee2928eba1c784f820ab78fb148",
+      "message_id": "1587328296721584269",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "AgentOps 2027",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328296721584269"
+    },
     "3e76b96665b11b94f1a259a024e7c078c87a1da0e4873b8d6cdc986764ff1460": {
       "canonical_url": "https://ticketa.co/event/dtx8yph8",
       "event_id": "3e76b96665b11b94f1a259a024e7c078c87a1da0e4873b8d6cdc986764ff1460",
@@ -3170,6 +3281,20 @@
       ],
       "thread_id": "1534352594858676317"
     },
+    "4b9e2a94080738f190142b5bdba8d0dae99e12c67c89cb6080a452df4c26c2bf": {
+      "canonical_url": "https://luma.com/zmjxnlm9",
+      "event_id": "4b9e2a94080738f190142b5bdba8d0dae99e12c67c89cb6080a452df4c26c2bf",
+      "message_id": "1587328304120205588",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "[Aidenteti Crew] BEYOND THE HACK : 빌딩 리캡 with CertiK",
+      "tags": [
+        "오프라인",
+        "AI",
+        "보안"
+      ],
+      "thread_id": "1587328304120205588"
+    },
     "4bcec278df8d760edb1c35d007ab27ec2057e2eddcbf2ababe3ab6d08835c3dd": {
       "canonical_url": "https://event-us.kr/iar/event/131852",
       "event_id": "4bcec278df8d760edb1c35d007ab27ec2057e2eddcbf2ababe3ab6d08835c3dd",
@@ -3251,6 +3376,18 @@
         "AI"
       ],
       "thread_id": "1526377119288918087"
+    },
+    "4ce943e8624b152d18d1a5225d813d681dcc327dcbca1ac1f60e2ff2f978f4bf": {
+      "canonical_url": "https://event-us.kr/zempie/event/142795",
+      "event_id": "4ce943e8624b152d18d1a5225d813d681dcc327dcbca1ac1f60e2ff2f978f4bf",
+      "message_id": "1587328113585426604",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "젬파이밋업 49 x H.I.P : 어쨌든, 게임은 사람이 만드니까.",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1587328113585426604"
     },
     "4d2fe56659d5ee2507c55632e8a302b9f67d76d3409557123d530a844704b3b1": {
       "canonical_url": "https://event-us.kr/mdocieyn/event/140156",
@@ -3988,6 +4125,20 @@
       ],
       "thread_id": "1526377100297375776"
     },
+    "5e109f5cc3648aa7ded0f4cdcc0939840dc69f7355b91f270c4f2c06f1e850a6": {
+      "canonical_url": "https://event-us.kr/dothack/event/142679",
+      "event_id": "5e109f5cc3648aa7ded0f4cdcc0939840dc69f7355b91f270c4f2c06f1e850a6",
+      "message_id": "1587328448693665894",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": ".HACK Conference 2027",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "보안"
+      ],
+      "thread_id": "1587328448693665894"
+    },
     "5e782c1963d5467005a294bd56f778775944c2e09da4839cd1b274837a6eaede": {
       "canonical_url": "https://event.imaginationgroup.co.kr/seminar/12",
       "event_id": "5e782c1963d5467005a294bd56f778775944c2e09da4839cd1b274837a6eaede",
@@ -4030,6 +4181,20 @@
       ],
       "thread_id": "1531813947987067043"
     },
+    "5f23cb48613207f9664e069cb5130f788c6ab3c1d9e7f7ca9372c93b1cc0e308": {
+      "canonical_url": "https://holyshield2027.com/conference",
+      "event_id": "5f23cb48613207f9664e069cb5130f788c6ab3c1d9e7f7ca9372c93b1cc0e308",
+      "message_id": "1587328312819056811",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "HolyShield 2027 Conference",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "보안"
+      ],
+      "thread_id": "1587328312819056811"
+    },
     "5f30ee108ff3a47a2be2c701ad46bcb7d40745995b7a1496cfddf641f84178b0": {
       "canonical_url": "https://luma.com/s2uzy2ge",
       "event_id": "5f30ee108ff3a47a2be2c701ad46bcb7d40745995b7a1496cfddf641f84178b0",
@@ -4067,6 +4232,20 @@
         "교육/부트캠프"
       ],
       "thread_id": "1507536427473440901"
+    },
+    "5fc06624a7d96852b03f73f64c7af46bdc7e2c91a208683a15826aaf55c77d6b": {
+      "canonical_url": "https://event-us.kr/no1startrun/event/143187",
+      "event_id": "5fc06624a7d96852b03f73f64c7af46bdc7e2c91a208683a15826aaf55c77d6b",
+      "message_id": "1587328152063967284",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "CAU AI 창업 해커톤",
+      "tags": [
+        "오프라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1587328152063967284"
     },
     "5fc967359e92cbd2e80d0eff13c5716e228ae402daecbf056091ebbd01e1ef01": {
       "canonical_url": "https://event-us.kr/nccf/event/129466",
@@ -4262,6 +4441,19 @@
         "AI"
       ],
       "thread_id": "1570639059297112157"
+    },
+    "62a1a01dd80f4f88b4966b3dc93ff6b72fbf4f88023d65a0577eeb86c71bfcb0": {
+      "canonical_url": "https://luma.com/wpa57o94",
+      "event_id": "62a1a01dd80f4f88b4966b3dc93ff6b72fbf4f88023d65a0577eeb86c71bfcb0",
+      "message_id": "1587328189716234341",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "빌드로그(BuildLog) #001, 천안 상륙 — 바이브 코딩 & 커피",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1587328189716234341"
     },
     "62b92952c2044d4ec9d7ca21a9fd9d36768b2be33d27bba88ebb1dfbca4ba2de": {
       "canonical_url": "https://docs.google.com/forms/d/e/1FAIpQLSduA3cBHtGwLYSGNCHk-iYDXtIyXmg6kwrIEJYG-CWbR4B4JA/viewform",
@@ -4588,6 +4780,20 @@
         "AI"
       ],
       "thread_id": "1521307034207912057"
+    },
+    "6b52449fa4b9996c6e21870a2c451ea8d7ffadec1051352d7460a73cf7510ccb": {
+      "canonical_url": "https://event-us.kr/awskrug/event/142749",
+      "event_id": "6b52449fa4b9996c6e21870a2c451ea8d7ffadec1051352d7460a73cf7510ccb",
+      "message_id": "1587328275171246164",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "AWS Community Builders Day Korea 2027",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "클라우드"
+      ],
+      "thread_id": "1587328275171246164"
     },
     "6b56737e80820d1ae5fa0b299105d73538030e295ed68f45b45c8cb68835d52f": {
       "canonical_url": "https://event-us.kr/exem/event/136209",
@@ -5476,6 +5682,19 @@
       ],
       "thread_id": "1572114063410991195"
     },
+    "791b9dc3fba7d5e0d55d799a441b7e9b160a44eb1cec370b4192b21cc6ffe39b": {
+      "canonical_url": "https://roscon.ros.org/kr/2027",
+      "event_id": "791b9dc3fba7d5e0d55d799a441b7e9b160a44eb1cec370b4192b21cc6ffe39b",
+      "message_id": "1587328390418010145",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "ROSCon Korea 2027",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나"
+      ],
+      "thread_id": "1587328390418010145"
+    },
     "79359022dcf59ad82cf059b306f0943e031348fbdf8bfaf6b5f280909de3a316": {
       "canonical_url": "https://dev-korea.com/events/ai-clarity-october-2026",
       "event_id": "79359022dcf59ad82cf059b306f0943e031348fbdf8bfaf6b5f280909de3a316",
@@ -5625,6 +5844,19 @@
         "AI"
       ],
       "thread_id": "1546687313340534835"
+    },
+    "7d6b672f735901edf78cd6f09bbe9756bccc151ec570b742d7737e740b7be815": {
+      "canonical_url": "https://event-us.kr/pleos27/event/143387",
+      "event_id": "7d6b672f735901edf78cd6f09bbe9756bccc151ec570b742d7737e740b7be815",
+      "message_id": "1587328399951663228",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "[현대자동차그룹] 개발자 컨퍼런스 Pleos 27",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나"
+      ],
+      "thread_id": "1587328399951663228"
     },
     "7d9796de72bac4fc9600ba8c6473e7651d1b313713711de2479ee8358c45e80e": {
       "canonical_url": "https://event-us.kr/loopers/event/131848",
@@ -5776,6 +6008,20 @@
         "공모전/대회"
       ],
       "thread_id": "1572114132382126223"
+    },
+    "809085deb69de48695d3d19f00d56b09d707177c2dc9000792d149e99c6a7de6": {
+      "canonical_url": "https://hackon.kr/e/1430a87b",
+      "event_id": "809085deb69de48695d3d19f00d56b09d707177c2dc9000792d149e99c6a7de6",
+      "message_id": "1587328197597335713",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "HACK:ON 겨울 AI 해커톤 온라인 부문",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1587328197597335713"
     },
     "80fc0501e724b1666f878d094093ac5b6559b457795b775764d42f56c5410ac6": {
       "canonical_url": "https://wma.co.kr/ax",
@@ -6551,6 +6797,19 @@
       ],
       "thread_id": "1579348491405234178"
     },
+    "8ed73cdad9a1a60680ec716b2b9f56dbdd92274fe6c5f4c71ca327cb1ea931e3": {
+      "canonical_url": "https://event-us.kr/langcon/event/143367",
+      "event_id": "8ed73cdad9a1a60680ec716b2b9f56dbdd92274fe6c5f4c71ca327cb1ea931e3",
+      "message_id": "1587328216497131704",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Inference Korea Meetup 2027 — 인퍼런스와 오픈소스 커뮤니티의 성장",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1587328216497131704"
+    },
     "8ef1f6b863ab8d2af0a5120a350ef2b3dcd5fc483613d1a463bf35a89ab3e4fb": {
       "canonical_url": "https://pvs-studio.com/en/webinar/32",
       "event_id": "8ef1f6b863ab8d2af0a5120a350ef2b3dcd5fc483613d1a463bf35a89ab3e4fb",
@@ -6680,6 +6939,20 @@
         "오프라인"
       ],
       "thread_id": "1540864546049097770"
+    },
+    "9233ec57d7c7075a377a51215597416c1a098ebdeca5f87aef8425ec6b3cd998": {
+      "canonical_url": "https://event-us.kr/itsman/event/143369",
+      "event_id": "9233ec57d7c7075a377a51215597416c1a098ebdeca5f87aef8425ec6b3cd998",
+      "message_id": "1587328254530945025",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "[잇츠맨 웨비나] AI 시대의 비즈니스 연속성을 위한 데이터 보안과 사이버 복원력 전략",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328254530945025"
     },
     "9280da42e7fb1a047a1d1ffe7a70bc165a4c19a6cfaa22da4b5eda42c4fc28da": {
       "canonical_url": "https://ostday.kr/",
@@ -7074,6 +7347,20 @@
       ],
       "thread_id": "1542390007300358176"
     },
+    "9af10713428cb3416a0f8788f7ab0e31bdec75af398c66f1adb156f3e7aea2ba": {
+      "canonical_url": "https://twilio.devpost.com/",
+      "event_id": "9af10713428cb3416a0f8788f7ab0e31bdec75af398c66f1adb156f3e7aea2ba",
+      "message_id": "1587328346612703325",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Twilio Voice AI Hackathon",
+      "tags": [
+        "온라인",
+        "해커톤",
+        "AI"
+      ],
+      "thread_id": "1587328346612703325"
+    },
     "9c5891d828c9765431b07e1373ec3681b699981b4baf49d7cac19888bf634e60": {
       "canonical_url": "https://event-us.kr/koshiphackathon/event/132963",
       "event_id": "9c5891d828c9765431b07e1373ec3681b699981b4baf49d7cac19888bf634e60",
@@ -7352,6 +7639,19 @@
       ],
       "thread_id": "1499922470528880700"
     },
+    "a35d60a0d91b6116ef7340f70996ef19dc9380d64193a029ea2cd93c2c19f536": {
+      "canonical_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+      "event_id": "a35d60a0d91b6116ef7340f70996ef19dc9380d64193a029ea2cd93c2c19f536",
+      "message_id": "1587328368741974067",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
+      "tags": [
+        "오프라인",
+        "공모전/대회"
+      ],
+      "thread_id": "1587328368741974067"
+    },
     "a3b1c5290479ffdb53cec0009827ed265a7d819211c0479607d572c0f2e289af": {
       "canonical_url": "https://luma.com/2guk5d34",
       "event_id": "a3b1c5290479ffdb53cec0009827ed265a7d819211c0479607d572c0f2e289af",
@@ -7527,6 +7827,20 @@
         "오프라인"
       ],
       "thread_id": "1564822252627689514"
+    },
+    "a6d3402dc3ada97e73167310ce353e59222b5496c2a423819d12b4a44a44d256": {
+      "canonical_url": "https://2026-friend-mixer-conference.vercel.app/",
+      "event_id": "a6d3402dc3ada97e73167310ce353e59222b5496c2a423819d12b4a44a44d256",
+      "message_id": "1587328307311943711",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328307311943711"
     },
     "a709f433fada743aa379ec02d8e7238fd34d6a840cb20ce8a9c89f429a0ffe36": {
       "canonical_url": "https://ticketa.co/event/871axvkx",
@@ -8637,6 +8951,32 @@
       ],
       "thread_id": "1529276452795715595"
     },
+    "be0e18da440a7060b1e7490b33ea4cb2c2dafac167423a13a88a3fb3b3080a59": {
+      "canonical_url": "https://holyshield2027.com/contest",
+      "event_id": "be0e18da440a7060b1e7490b33ea4cb2c2dafac167423a13a88a3fb3b3080a59",
+      "message_id": "1587328246926807142",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "HolyShield 2027 Contest (침투 테스트 대회)",
+      "tags": [
+        "오프라인",
+        "공모전/대회",
+        "보안"
+      ],
+      "thread_id": "1587328246926807142"
+    },
+    "be189d91573c1ed4f9ee266d802df521ce6eb8c6ebe96a95c532a401407e1398": {
+      "canonical_url": "https://luma.com/upside-seoul",
+      "event_id": "be189d91573c1ed4f9ee266d802df521ce6eb8c6ebe96a95c532a401407e1398",
+      "message_id": "1587328139061629071",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "CoinEasy Seoul Live: Upside Arena Edition",
+      "tags": [
+        "오프라인"
+      ],
+      "thread_id": "1587328139061629071"
+    },
     "be2a4fd6a13623dbbd6e2937f195527b19609b23852011fca51c8a0d8f2df0ca": {
       "canonical_url": "https://hackon.kr/e/d0c8a7e5",
       "event_id": "be2a4fd6a13623dbbd6e2937f195527b19609b23852011fca51c8a0d8f2df0ca",
@@ -8732,6 +9072,19 @@
         "오프라인"
       ],
       "thread_id": "1579348436619366523"
+    },
+    "c0c06c347e600e4679ceee56779bd1dacd5ae0b4c175b0f941357545710470be": {
+      "canonical_url": "https://luma.com/4ecr2a8q",
+      "event_id": "c0c06c347e600e4679ceee56779bd1dacd5ae0b4c175b0f941357545710470be",
+      "message_id": "1587328161597759549",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Talk Together with FDE",
+      "tags": [
+        "오프라인",
+        "AI"
+      ],
+      "thread_id": "1587328161597759549"
     },
     "c1a2050e725eef5d260d65cdbb529910e704abb00ba9715b09b15ffca94c8897": {
       "canonical_url": "https://luma.com/kdth-2026",
@@ -9436,6 +9789,19 @@
       ],
       "thread_id": "1566270676686340119"
     },
+    "cf2e1a0c66feebe0164f8c0d0fb0cfdfb9b608eee7d5115e764df8185e5e04af": {
+      "canonical_url": "https://event-us.kr/swypim/event/143424",
+      "event_id": "cf2e1a0c66feebe0164f8c0d0fb0cfdfb9b608eee7d5115e764df8185e5e04af",
+      "message_id": "1587328232502468823",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "AI와 함께 기획부터 출시, 운영까지! 6주 만에 팀으로 완성하는 웹 프로젝트 [스위프 웹 17기]",
+      "tags": [
+        "온라인",
+        "AI"
+      ],
+      "thread_id": "1587328232502468823"
+    },
     "cf742b1be900b9ffab31dfbb75d0ba57bc966438bb35a6ed50f2c54714c17757": {
       "canonical_url": "https://ticketa.co/event/7fm5o8fo",
       "event_id": "cf742b1be900b9ffab31dfbb75d0ba57bc966438bb35a6ed50f2c54714c17757",
@@ -9448,6 +9814,19 @@
         "컨퍼런스/세미나"
       ],
       "thread_id": "1499922510819491980"
+    },
+    "cfa97de09854feac8b92dd86bb40f8ad27ddbad55d81e8412fa41618a167a0bb": {
+      "canonical_url": "https://event-us.kr/f1support/event/143210",
+      "event_id": "cfa97de09854feac8b92dd86bb40f8ad27ddbad55d81e8412fa41618a167a0bb",
+      "message_id": "1587328171861348374",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "스노우플레이크 유저 그룹 2027 New Year 스페셜 밋업 (19회)",
+      "tags": [
+        "오프라인",
+        "클라우드"
+      ],
+      "thread_id": "1587328171861348374"
     },
     "cfbe5736bfca4f9720500d458eb791021b986a991c1d21a5cb3e21c32fc8000d": {
       "canonical_url": "https://rocketpunch.com/event/lROAEQtTgE",
@@ -9721,6 +10100,20 @@
         "컨퍼런스/세미나"
       ],
       "thread_id": "1499922413952041141"
+    },
+    "d4794b7e99b671dc941937847f4a2df47dd6f5c50668da2397586d5858e26514": {
+      "canonical_url": "https://event-us.kr/fastcampusfde/event/143151",
+      "event_id": "d4794b7e99b671dc941937847f4a2df47dd6f5c50668da2397586d5858e26514",
+      "message_id": "1587328129633099884",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "2027년, 기업의 AI 전환을 이끄는 FDE는 어떻게 일할까? — AX 과제 발굴부터 폐쇄망 AI 개발까지",
+      "tags": [
+        "온라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328129633099884"
     },
     "d47d6375ef0af9a239911b03d15c874cb9e2df7c425a0ca9ca7a29a23501bb8d": {
       "canonical_url": "https://ticketa.co/event/6hsfup2t",
@@ -10695,6 +11088,20 @@
       ],
       "thread_id": "1486510379554050071"
     },
+    "e8d40e464d8d06f0bc756109f8a737034666dda388567a935be7508d7731e2d3": {
+      "canonical_url": "https://iapqb.org/challenge",
+      "event_id": "e8d40e464d8d06f0bc756109f8a737034666dda388567a935be7508d7731e2d3",
+      "message_id": "1587328371627401368",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "제1회 AI 문해력 경진대회",
+      "tags": [
+        "온라인",
+        "공모전/대회",
+        "AI"
+      ],
+      "thread_id": "1587328371627401368"
+    },
     "e96e067d62a4a2885a4c199e009a6fed14377314488e36cf2affc327fd271ead": {
       "canonical_url": "https://meetup.com/awskrug/events/316892907",
       "event_id": "e96e067d62a4a2885a4c199e009a6fed14377314488e36cf2affc327fd271ead",
@@ -11185,6 +11592,19 @@
       ],
       "thread_id": "1569570361853354106"
     },
+    "f28abcca305e3a5f2508e76f7b93395c15a596419055f733187bccaaf402fdf8": {
+      "canonical_url": "https://contest.com2us.com/gamecontest/guide",
+      "event_id": "f28abcca305e3a5f2508e76f7b93395c15a596419055f733187bccaaf402fdf8",
+      "message_id": "1587328424995848308",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+      "tags": [
+        "온라인",
+        "공모전/대회"
+      ],
+      "thread_id": "1587328424995848308"
+    },
     "f2aa852ff87f14205749859ac124fe503615c7c51f993807742c3cea56680af9": {
       "canonical_url": "https://jeckathon.ject.kr/",
       "event_id": "f2aa852ff87f14205749859ac124fe503615c7c51f993807742c3cea56680af9",
@@ -11656,6 +12076,20 @@
       ],
       "thread_id": "1536519519047123047"
     },
+    "fb65969fbc4d0f0616927ad9bc6a9cd8ae0801e88bb389c71a167eaa135303a6": {
+      "canonical_url": "https://event-us.kr/techive/event/142776",
+      "event_id": "fb65969fbc4d0f0616927ad9bc6a9cd8ae0801e88bb389c71a167eaa135303a6",
+      "message_id": "1587328326333374516",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Techive 열 번째 발표: 배우고 만들고 경험하는 Agent",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "AI"
+      ],
+      "thread_id": "1587328326333374516"
+    },
     "fbcd018ad2d2a93191b4b39eedf65a02b96d3cb819ee7f646b6743e9c08b2692": {
       "canonical_url": "https://snowflake.com/snowflake-hackathon-2026-korea",
       "event_id": "fbcd018ad2d2a93191b4b39eedf65a02b96d3cb819ee7f646b6743e9c08b2692",
@@ -11777,6 +12211,20 @@
         "오프라인"
       ],
       "thread_id": "1527465397345976351"
+    },
+    "fe947f90425c993ff2d6b49b7d944b3baf88abd071994063be7662e2a7fa0494": {
+      "canonical_url": "https://event-us.kr/hso/event/142642",
+      "event_id": "fe947f90425c993ff2d6b49b7d944b3baf88abd071994063be7662e2a7fa0494",
+      "message_id": "1587328381047804010",
+      "posted": true,
+      "posted_at": "2026-12-29T13:35:11.310095+09:00",
+      "source_title": "Fabric Analyst in a Day — Power BI 사용자를 위한 Microsoft Fabric 실습 워크숍",
+      "tags": [
+        "오프라인",
+        "컨퍼런스/세미나",
+        "클라우드"
+      ],
+      "thread_id": "1587328381047804010"
     },
     "ff6c183c203257145a1bf29807ef787fd8a2af58748b1f167246552dc66e483f": {
       "canonical_url": "https://m.jobkorea.co.kr/help/notice/view?B_No=15041",
